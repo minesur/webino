@@ -1,0 +1,537 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: "Vazir";
+    src: url("./fonts/Vazirmatn-ExtraLight.ttf") format("truetype");
+    font-weight: 200;
+}
+
+@font-face {
+    font-family: "Vazir";
+    src: url("./fonts/Vazirmatn-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Vazir";
+    src: url("./fonts/Vazirmatn-Medium.ttf") format("truetype");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Vazir";
+    src: url("./fonts/Vazirmatn-Black.ttf") format("truetype");
+    font-weight: 900;
+}
+body {
+    font-family: "vazir";
+    background: linear-gradient(to left, #111, #1d1d1d);
+    scroll-behavior: smooth;
+}
+.name-me {
+    color: #2979FF;
+    text-align: center;
+    padding: 5px;
+    background: linear-gradient(330deg, #111 20%, #333);;
+}
+.header {
+    width: 100%;
+    height: 83px;
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #2979FF;
+}
+.name-wbsite {
+    color: #2979FF;
+    padding-right: 163px;
+    font-weight: 900;
+    font-size: 1.6rem;
+}
+.ul-list {
+    color: #eee;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    font-weight: 400;
+}
+.box-search {
+    padding-left: 163px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.search {
+    width: 280px;
+    background-color: #333333;
+    border: none;
+    border-radius: 40px;
+    padding: 5px 15px 5px 0px;
+    font-family: "vazir";
+    font-weight: 200;
+    color: #eee;
+    transition: 200ms ease 50ms;
+}
+.button-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    font-family: "vazir";
+    border-radius: 40px;
+    padding: 5px 5px 5px 5px;
+    background-color: #2979FF;
+    border: none;
+    transition: 200ms ease 50ms;
+    font-weight: 500;
+}
+.text-submit {
+    text-decoration: none;
+    color: #000000;
+}
+.button-submit:hover {
+    transform: scale(1.08);
+}
+input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+}
+input:focus {
+    outline: none;
+    box-shadow: none;
+    transform: scale(1.03);
+    box-shadow: 0px 0px 5px 0.1px #2979FF;
+}
+.home,
+.trending,
+.categories,
+.about {
+    transition: 200ms ease 20ms;
+}
+.home:hover,
+.trending:hover,
+.categories:hover,
+.about:hover {
+    color: #2979FF;
+    cursor: pointer;
+    transform: scale(1.2);
+}
+.main {
+    position: relative;
+}
+.box-welcome {
+    width: 82%;
+    background-color: #fff;
+    margin: 30px auto;
+    text-align: center;
+    border-radius: 12px;
+    background: linear-gradient(330deg, #111 20%, #333);
+    color: #eee;
+    padding: 4rem 2rem;
+    border: 1px solid #414141;
+}
+.title-welcome {
+    font-size: 2.5rem;
+    font-weight: 900;
+    padding-bottom: 12px;
+    color: #2979FF;
+}
+.paragraph-welcome {
+    font-weight: 100;
+    padding-bottom: 18px;
+}
+.button-welcome {
+    width: 150px;
+    padding: 10px;
+    border-radius: 40px;
+    border: none;
+    background-color: #2979FF;
+    transition: 300ms ease 20ms;
+}
+.text-button-welcome {
+    color: #000000;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-family: "vazir";
+    font-weight: 500;
+}
+.button-welcome:hover {
+    transform: scale(1.03);
+}
+.Popular-Categories {
+    width: 82%;
+    margin: 0 auto;
+}
+.title-categories {
+    color: #2979FF;
+    padding-top: 20px;
+    border-bottom: 1px solid #3F3F3F;
+    padding-bottom: 10px;
+
+}
+.box-categories {
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+.box {
+    width: 100%;
+    background-color: #333333;
+    border-radius: 12px;
+    border: 1px solid #414141;
+    padding: 25px;
+    transition: 300ms ease 20ms;
+}
+.icon {
+    font-size: 3rem;
+    display: block;
+    text-align: center;
+}
+.name-categories {
+    color: #eee;
+    text-align: center;
+    font-weight: 400;
+    padding-bottom: 7px;
+}
+.P-Categories {
+    color: #2979FF;
+    text-align: center;
+    font-size: 0.805rem;
+}
+.box:hover {
+    border: 1px solid #2979FF;
+}
+.Featured-content {
+    width: 82%;
+    margin: 0 auto;
+}
+.title-content {
+    color: #2979FF;
+    padding-top: 20px;
+    border-bottom: 1px solid #3F3F3F;
+    padding-bottom: 10px;
+}
+.boxs-content {
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.box-content {
+    width: 100%;
+    background: #222;
+    border-radius: 12px;
+    border: 1px solid #474747;
+    transition: all 300ms ease 20ms;
+}
+.icon-content {
+    height: 200px;
+    background: linear-gradient(to right top, #333 40%, #474747);
+    border-radius: 12px 12px 0 0;
+    font-size: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+.info {
+    padding: 10px;
+}
+.title-content-box {
+    color: #eee;
+    font-weight: 500;
+}
+.ul-info {
+    padding-top: 10px;
+    color: #9C9C9C;
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    padding-bottom: 5px;
+}
+.info-content {
+    color: #9C9C9C;
+}
+.box-content:hover {
+    border: 1px solid #2979FF;
+}
+.footer {
+    background-color: #000000;
+    border-top: 1px solid #2979FF;
+    margin-top: 30px;
+    padding: 2rem;
+    position: relative;
+}
+.footer-ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+.footer-list {
+    font-size: 0.9rem;
+    color: #9C9C9C;
+    cursor: pointer;
+    transition: all 300ms ease 30ms;
+}
+.text-copyright {
+    color: #eee;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.9rem;
+}
+.footer-list:hover {
+    color: #eee;
+}
+.back-to-wbsite {
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    background-color: #2979FF;
+    bottom: 15px;
+    right: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 12px;
+    padding-top: 6px;
+    transition: all 300ms ease 50ms;
+}
+.aroow-icon {
+    color: #000000;
+    width: 25px;
+    height: 25px;
+}
+.back-to-wbsite:hover {
+    transform: translateY(-5px);
+}
+
+/* =========================
+   Tablet - تبلت
+========================= */
+
+@media (max-width: 1023px) {
+
+    .header {
+        padding: 15px 4%;
+        height: auto;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .name-wbsite {
+        padding-right: 0;
+        font-size: 1.3rem;
+    }
+
+    .ul-list {
+        gap: 20px;
+        font-size: 0.9rem;
+    }
+
+    .box-search {
+        padding-left: 0;
+    }
+
+    .search {
+        width: 180px;
+    }
+
+    .Popular-Categories,
+    .Featured-content {
+        width: 90%;
+    }
+
+    .box-categories {
+        flex-wrap: wrap;
+    }
+
+    .box {
+        width: calc(50% - 10px);
+    }
+
+    .boxs-content {
+        flex-wrap: wrap;
+    }
+
+    .box-content {
+        width: calc(50% - 10px);
+    }
+
+    .footer-ul {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+}
+
+
+/* =========================
+   Mobile - موبایل
+========================= */
+
+@media (max-width: 767px) {
+
+    .name-me {
+        font-size: 0.8rem;
+    }
+
+    .header {
+        flex-direction: column;
+        padding: 18px 4%;
+        gap: 18px;
+    }
+
+    .name-wbsite {
+        padding: 0;
+        font-size: 1.3rem;
+    }
+
+    .ul-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        font-size: 0.85rem;
+    }
+
+    .box-search {
+        width: 100%;
+        padding: 0;
+    }
+
+    .search {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .main {
+        width: 100%;
+    }
+
+    .box-welcome {
+        width: 92%;
+        padding: 2.5rem 1rem;
+    }
+
+    .title-welcome {
+        font-size: 1.7rem;
+    }
+
+    .paragraph-welcome {
+        font-size: 0.85rem;
+        line-height: 2;
+    }
+
+    .Popular-Categories,
+    .Featured-content {
+        width: 92%;
+    }
+
+    .box-categories {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .box {
+        width: calc(50% - 6px);
+        padding: 20px 10px;
+    }
+
+    .icon {
+        font-size: 2.5rem;
+    }
+
+    .boxs-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .box-content {
+        width: 100%;
+    }
+
+    .icon-content {
+        height: 170px;
+    }
+
+    .ul-info {
+        flex-wrap: wrap;
+        gap: 10px 20px;
+        font-size: 0.8rem;
+    }
+
+    .info-content {
+        font-size: 0.85rem;
+        line-height: 1.9;
+    }
+
+    .footer {
+        padding: 1.5rem 1rem;
+    }
+
+    .footer-ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px 20px;
+    }
+
+    .footer-list {
+        font-size: 0.8rem;
+    }
+
+    .text-copyright {
+        font-size: 0.8rem;
+        line-height: 1.8;
+    }
+
+    .back-to-wbsite {
+        width: 36px;
+        height: 36px;
+        right: 12px;
+        bottom: 12px;
+    }
+}
+
+
+/* =========================
+   Small Mobile - موبایل کوچک
+========================= */
+
+@media (max-width: 380px) {
+
+    .title-welcome {
+        font-size: 1.45rem;
+    }
+
+    .box {
+        padding: 18px 8px;
+    }
+
+    .name-categories {
+        font-size: 0.85rem;
+    }
+
+    .P-Categories {
+        font-size: 0.7rem;
+    }
+
+    .ul-list {
+        gap: 12px;
+        font-size: 0.78rem;
+    }
+}
